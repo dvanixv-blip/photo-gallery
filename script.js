@@ -1,30 +1,16 @@
-body {
-    font-family: Arial, sans-serif;
-    margin: 20px;
-    text-align: center;
+function upDate(previewPic) {
+    const imageDiv = document.getElementById("image");
+
+    imageDiv.style.backgroundImage = "url('" + previewPic.src + "')";
+    imageDiv.style.backgroundSize = "contain";
+    imageDiv.style.backgroundRepeat = "no-repeat";
+    imageDiv.style.backgroundPosition = "center";
+    imageDiv.textContent = previewPic.alt;
 }
 
-#image {
-    width: 600px;
-    height: 400px;
-    margin: 20px auto;
-    border: 3px solid black;
-    background-color: #eeeeee;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-    font-size: 20px;
-}
+function undo() {
+    const imageDiv = document.getElementById("image");
 
-.preview {
-    width: 180px;
-    height: 120px;
-    object-fit: contain;
-    border: 2px solid black;
-    margin: 10px;
-    cursor: pointer;
+    imageDiv.style.backgroundImage = "none";
+    imageDiv.textContent = "Hover over an image below to display here.";
 }
