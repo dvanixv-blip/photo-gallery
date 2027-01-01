@@ -1,0 +1,22 @@
+```css
+#image {
+    width: 500px;
+    height: 300px;
+    border: 3px solid black;
+    background-color: #eeeeee;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    line-height: 300px;
+    margin-bottom: 20px;
+}
+
+.preview {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    margin: 5px;
+    border: 2px solid black;
+    cursor: pointer;
+}
+```
