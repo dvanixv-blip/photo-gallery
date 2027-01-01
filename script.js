@@ -1,16 +1,24 @@
-
-function upDate(previewPic) {
-    console.log("Mouse over image");
-
-    document.getElementById("image").style.backgroundImage =
-        "url('" + previewPic.src + "')";
-
-    document.getElementById("image").innerHTML = previewPic.alt;
+#image {
+    width: 600px;
+    height: 400px;
+    border: 3px solid black;
+    margin: 20px auto;
+    background-color: #eeeeee;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    text-align: center;
 }
 
-function undo() {
-    document.getElementById("image").style.backgroundImage = "url('')";
-
-    document.getElementById("image").innerHTML =
-        "Hover over an image below to display here.";
+.preview {
+    width: 180px;
+    height: 120px;
+    object-fit: contain;
+    border: 2px solid black;
+    margin: 10px;
+    cursor: pointer;
 }
