@@ -1,8 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    text-align: center;
+}
+
 #image {
     width: 600px;
     height: 400px;
-    border: 3px solid black;
     margin: 20px auto;
+    border: 3px solid black;
     background-color: #eeeeee;
     background-repeat: no-repeat;
     background-position: center;
@@ -10,8 +16,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
     font-size: 20px;
-    text-align: center;
 }
 
 .preview {
