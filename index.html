@@ -1,0 +1,38 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="image">
+        Hover over an image below to display here.
+    </div>
+
+    <img class="preview"
+         src="anh1.jpg"
+         alt="Túi laptop Phenikaa"
+         onmouseover="upDate(this)"
+         onmouseout="undo()">
+
+    <img class="preview"
+         src="anh2.jpg"
+         alt="Ảnh sản phẩm thứ hai"
+         onmouseover="upDate(this)"
+         onmouseout="undo()">
+
+    <img class="preview"
+         src="anh3.jpg"
+         alt="Ảnh sản phẩm thứ ba"
+         onmouseover="upDate(this)"
+         onmouseout="undo()">
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
