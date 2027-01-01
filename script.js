@@ -1,13 +1,11 @@
+
 function upDate(previewPic) {
     console.log("Mouse over image");
 
-    console.log("Alt:", previewPic.alt);
-    console.log("Source:", previewPic.src);
-
-    document.getElementById("image").innerHTML = previewPic.alt;
-
     document.getElementById("image").style.backgroundImage =
         "url('" + previewPic.src + "')";
+
+    document.getElementById("image").innerHTML = previewPic.alt;
 }
 
 function undo() {
